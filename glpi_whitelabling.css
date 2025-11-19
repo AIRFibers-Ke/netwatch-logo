@@ -1,0 +1,28 @@
+
+/* Main logo - expanded sidebar (100x55px) */
+.page .glpi-logo {
+    background: url(https://raw.githubusercontent.com/AIRFibers-Ke/netwatch-logo/main/netwatch.png) no-repeat !important;
+    background-size: contain !important;
+    background-position: center !important;
+    height: 55px !important;
+    width: 100px !important;
+}
+
+/* Small logo - collapsed sidebar (40x40px) */
+body.navbar-collapsed .navbar-brand .glpi-logo {
+    background: url("https://raw.githubusercontent.com/AIRFibers-Ke/netwatch-logo/main/netwatch.png") no-repeat !important;
+    background-size: contain !important;
+    background-position: center !important;
+    width: 40px !important;
+    height: 40px !important;
+}
+
+/* Login page logo (200x110px) */
+.page-anonymous .glpi-logo,
+body.welcome-anonymous .glpi-logo {
+    background: url(https://raw.githubusercontent.com/AIRFibers-Ke/netwatch-logo/main/netwatch.png) no-repeat !important;
+    background-size: contain !important;
+    background-position: center !important;
+    width: 200px !important;
+    height: 110px !important;
+}
